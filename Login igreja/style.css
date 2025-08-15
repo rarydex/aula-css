@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+  padding: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  flex: 1;
+  max-width: 400px;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.login-box label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-box button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #1e90ff;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login-box button:hover {
+  background-color: #005cbf;
+}
+
+.logo-box {
+  flex: 1;
+  text-align: center;
+}
+.logo-box img {
+  max-width: 80%;
+  height: auto;
+}
+
+/* Rodapé */
+footer {
+  background-color: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Popup de erro (só aparecerá via JS) */
+.popup-erro {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #dc3545;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  opacity: 0.95;
+  z-index: 1000;
+  transition: opacity 0.5s;
+}
+.hidden {
+  display: none;
+}
